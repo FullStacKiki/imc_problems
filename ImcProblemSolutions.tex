@@ -19,19 +19,37 @@
   {\begin{proof}[Solution]}
   {\end{proof}}
 
-\title{Practice Exercises for IMC}
-\author{Alessandro Ravanelli}
-\date{\today}
-
+\title{\textbf{Practice Exercises for IMC}}
+\date{}
 \begin{document}
 \maketitle
 
 \section{Exercise 1}
-\textbf{Problem 1 (August 3 2022)}\\
-Let $f:[0,1] \to (0, +\infty)$ be an integrable function such that $f(x)\times f(1 - x) = 1$ for $x \in [0,1]$. Prove that: 
+\textbf{Problem 1 (IMC 2022, Day 1).}
+Let $f:[0,1]\to(0,+\infty)$ be an integrable function such that
+$f(x)\cdot f(1-x)=1$ for all $x\in[0,1]$. Prove that
 \[
-\int_{0}^{1} f(x)dx \geq 1
+  \int_0^1 f(x)\,dx \geq 1.
 \]
-\\
-\textbf{Soluzione}
+
+\begin{solution}
+Fix $x\in[0,1]$. Since $f(x),f(1-x)>0$, the AM--GM inequality gives
+\[
+  \frac{f(x)+f(1-x)}{2} \geq \sqrt{f(x)\,f(1-x)} = \sqrt{1} = 1,
+\]
+so $f(x)+f(1-x)\geq 2$ for every $x\in[0,1]$. Integrating over $[0,1]$,
+\[
+  \int_0^1 f(x)\,dx + \int_0^1 f(1-x)\,dx \geq 2.
+\]
+With the substitution $t=1-x$, $dx=-dt$,
+\[
+  \int_0^1 f(1-x)\,dx = -\int_1^0 f(t)\,dt = \int_0^1 f(t)\,dt.
+\]
+Let $I=\int_0^1 f(x)\,dx$. Then both integrals equal $I$, so
+$2I\geq 2$, i.e.\ $I\geq 1$.
+\end{solution}
+
+\begin{remark}
+Equality holds for $f\equiv 1$.
+\end{remark}
 \end{document}
