@@ -52,4 +52,25 @@ $2I\geq 2$, i.e.\ $I\geq 1$.
 \begin{remark}
 Equality holds for $f\equiv 1$.
 \end{remark}
+
+
+\textbf{Problem 1 (IMC 2026, Day 1).} Show that the equation $cos(cos\ x) = sin(sin\ x)$ has no real solutions.
+\begin{proof}
+Assume by contradiction that the equation has a real solution, then:
+\[
+ cos(cos \ x) = sin (sin \ x)
+\]
+Using the following trigonometry identity $cos \theta = sin( \frac{\pi}{2} - \theta)$ then,
+\[
+sin (\frac{\pi}{2} - cos \ x) = sin (sin \ x )
+\]
+\textbf{Case 1 $(k = 0)$ }
+\\
+Since $k = 0$ we get
+\begin{align*}
+  \frac{\pi}{2} - cos \ x &= sin \ x \\
+  sin \ x + cos \ x &= \frac{\pi}{2}
+\end{align*}
+Since $sin \ x + cos \ x$ has no results greater than $\sqrt{2} \approx 1.4$ and $\frac{\pi}{2} \approx 1.571$ the equation has no real solution.
+\end{proof}
 \end{document}
